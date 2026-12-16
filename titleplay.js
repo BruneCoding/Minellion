@@ -1,0 +1,1 @@
+export function titlePlayWanted({query:l=null,config:n=null,player:t=""}){if(l==="1")return!0;if(l==="0")return!1;const e=n?.titlePlay;return e===!0?!0:typeof e=="number"&&!!t&&titlePlayBucket(t)<e}export function titlePlayBucket(l){const n="title_play:"+l;let t=2166136261;for(let e=0;e<n.length;e++)t^=n.charCodeAt(e),t=Math.imul(t,16777619);return(t>>>0)%100}
